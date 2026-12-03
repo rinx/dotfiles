@@ -475,20 +475,20 @@
         "nixos-generators": "nixos-generators_2",
         "nixpkgs": [
           "nixpkgs"
-        ]
+        ],
+        "nixpkgs-unstable": "nixpkgs-unstable"
       },
       "locked": {
-        "lastModified": 1786189340,
-        "narHash": "sha256-V8SiNvzyzLNX77Yfi6+FPJeApe4wo6kHhhSVsyuz7fE=",
-        "owner": "rinx",
+        "lastModified": 1795732247,
+        "narHash": "sha256-QDGqVRU0944bwqnA36o57Xzyog7TXP3fK82hRjEhRAU=",
+        "owner": "nixos-lima",
         "repo": "nixos-lima",
-        "rev": "85e4bb668fc806184271df007535c8372bcb1d04",
+        "rev": "990dd1a9293a5cf732b1be850f5509dc1bb4d0c8",
         "type": "github"
       },
       "original": {
-        "owner": "rinx",
+        "owner": "nixos-lima",
         "repo": "nixos-lima",
-        "rev": "85e4bb668fc806184271df007535c8372bcb1d04",
         "type": "github"
       }
     },
@@ -535,6 +535,22 @@
       "original": {
         "owner": "nix-community",
         "repo": "nixpkgs.lib",
+        "type": "github"
+      }
+    },
+    "nixpkgs-unstable": {
+      "locked": {
+        "lastModified": 1795371335,
+        "narHash": "sha256-oa2P5WZer1A4wuhatl92JyHHEjrrOdIyuvTuI5LUi9Q=",
+        "owner": "nixos",
+        "repo": "nixpkgs",
+        "rev": "619c39f6eac5d1ed6b8f073a9414baf7034b2356",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nixos",
+        "ref": "nixpkgs-unstable",
+        "repo": "nixpkgs",
         "type": "github"
       }
     },
