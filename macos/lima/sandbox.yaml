@@ -1,12 +1,12 @@
 # Template using nixos-lima
 # ref: https://github.com/nixos-lima/nixos-lima
 images:
-  - location: "https://github.com/rinx/dotfiles/releases/download/2026.09.26/nixos-lima-aarch64.qcow2"
+  - location: "https://github.com/rinx/dotfiles/releases/download/2026.12.03/nixos-lima-aarch64.qcow2"
     arch: "aarch64"
-    digest: "sha512:75fd31638f8b3cb28ff40a152bd2fffab929dfcef7d8e729a4aa5a7ebb4abd3aff9d7848288bdf739c9e60a1e52d2220e212f0bf2952eef15ff62c392a4570c9"
-  - location: "https://github.com/rinx/dotfiles/releases/download/2026.09.26/nixos-lima-x86_64.qcow2"
+    digest: "sha512:b816d3dec731a2f289595c5b749f79caf54e6f70cb89babcdddf7b4ba3e93fe7036bdee2e2eae7243698d7e7d60678a825e03f3c8a6f3d194c91dca2b4240640"
+  - location: "https://github.com/rinx/dotfiles/releases/download/2026.12.03/nixos-lima-x86_64.qcow2"
     arch: "x86_64"
-    digest: "sha512:2b7f5e527e1c777a9633eaeba85b9fc8fae1a3968d0bb86a45ebfe31add9420fec235275710bfd04813054a891a7f2d1548a38be815b8a7e803962465077511c"
+    digest: "sha512:2b96529948ed4aa56590c8106b8fa51098ff4942fca0206530f50d3b0e20c5c93966ff87cacc5bad4b2c50e46a0dc924a2a10e71321eb7f7cbfc9286490b70e1"
 cpus: 2
 memory: 4GiB
 portForwards:
