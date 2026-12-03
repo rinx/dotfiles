@@ -9,19 +9,19 @@ workflows:
         - 'actions/download-artifact@v8.0.2'
         - 'actions/upload-artifact@v7.0.2'
         - 'benchmark-action/github-action-benchmark@v1.22.2'
-        - 'cachix/cachix-action@v17'
+        - 'cachix/cachix-action@v18'
         - 'cachix/install-nix-action@v32.1.0'
         - 'wimpysworld/nothing-but-nix@v12'
     '.github/workflows/build-image.yaml':
         - 'actions/checkout@v7.0.1'
         - 'actions/create-github-app-token@v3.4.0'
         - 'actions/upload-artifact@v7.0.2'
-        - 'cachix/cachix-action@v17'
+        - 'cachix/cachix-action@v18'
         - 'cachix/install-nix-action@v32.1.0'
     '.github/workflows/lint.yaml':
         - 'actions/checkout@v7.0.1'
         - 'actions/create-github-app-token@v3.4.0'
-        - 'cachix/cachix-action@v17'
+        - 'cachix/cachix-action@v18'
         - 'cachix/install-nix-action@v32.1.0'
         - 'nicknovitski/nix-develop@v1.2.1'
         - 'reviewdog/action-ast-grep@v1.70.2'
@@ -39,7 +39,7 @@ workflows:
     '.github/workflows/nix.yml':
         - 'actions/checkout@v7.0.1'
         - 'actions/create-github-app-token@v3.4.0'
-        - 'cachix/cachix-action@v17'
+        - 'cachix/cachix-action@v18'
         - 'cachix/install-nix-action@v32.1.0'
         - 'wimpysworld/nothing-but-nix@v12'
     '.github/workflows/release.yaml':
@@ -47,7 +47,7 @@ workflows:
         - 'actions/create-github-app-token@v3.4.0'
         - 'actions/download-artifact@v8.0.2'
         - 'actions/upload-artifact@v7.0.2'
-        - 'cachix/cachix-action@v17'
+        - 'cachix/cachix-action@v18'
         - 'cachix/install-nix-action@v32.1.0'
 dependencies:
     'actions/checkout@v7.0.1':
@@ -75,9 +75,9 @@ dependencies:
         commit: 'sha1-4322e5726e6334590d251fc4f92bec0efafc45dc'
         owner_id: 91769432
         repo_id: 219665796
-    'cachix/cachix-action@v17':
-        ref: 'v17'
-        commit: 'sha1-38b082610b782e7e93e209c35fd730d399dee866'
+    'cachix/cachix-action@v18':
+        ref: 'v18'
+        commit: 'sha1-982fc1dcbd6f7b2fc2fffb14df5755bd482f4a1d'
         owner_id: 36824654
         repo_id: 211717886
     'cachix/install-nix-action@v32.1.0':
