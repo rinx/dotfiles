@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796261510550,
+  "lastUpdate": 1796262440235,
   "repoUrl": "https://github.com/rinx/dotfiles",
   "entries": {
     "Benchmark": [
@@ -39039,6 +39039,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "neovim load time",
             "value": 72.6979996,
+            "unit": "ms"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "116073707+rinx-app[bot]@users.noreply.github.com",
+            "name": "rinx-app[bot]",
+            "username": "rinx-app[bot]"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "46653c53d54e0e1860196bade0cf5d7b5cfe1b17",
+          "message": "chore(lima-nixos): update lima-nixos images to 2026.12.03 (#492)\n\nCo-authored-by: rinx-app[bot] <116073707+rinx-app[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-03T01:44:17Z",
+          "tree_id": "c3ba80f476d751de2a4f147f985534fbe491fd1a",
+          "url": "https://github.com/rinx/dotfiles/commit/46653c53d54e0e1860196bade0cf5d7b5cfe1b17"
+        },
+        "date": 1796262437507,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "zsh load time",
+            "value": 56.46458249999999,
+            "unit": "ms"
+          },
+          {
+            "name": "neovim load time",
+            "value": 93.58578160000002,
             "unit": "ms"
           }
         ]
