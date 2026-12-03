@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796262440235,
+  "lastUpdate": 1796283534807,
   "repoUrl": "https://github.com/rinx/dotfiles",
   "entries": {
     "Benchmark": [
@@ -39073,6 +39073,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "neovim load time",
             "value": 93.58578160000002,
+            "unit": "ms"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "rintaro.okamura@gmail.com",
+            "name": "Rintaro Okamura",
+            "username": "rinx"
+          },
+          "committer": {
+            "email": "rintaro.okamura@gmail.com",
+            "name": "Rintaro Okamura",
+            "username": "rinx"
+          },
+          "distinct": true,
+          "id": "ee4dfdadbb78ba1531a67f567d2b19a7a3d9bc78",
+          "message": "macos/lima: fix message template\n\nSigned-off-by: Rintaro Okamura <rintaro.okamura@gmail.com>",
+          "timestamp": "2026-12-03T16:34:48+09:00",
+          "tree_id": "5452025c846aacf3bb1339f5008ee49a15350a14",
+          "url": "https://github.com/rinx/dotfiles/commit/ee4dfdadbb78ba1531a67f567d2b19a7a3d9bc78"
+        },
+        "date": 1796283533028,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "zsh load time",
+            "value": 40.69442,
+            "unit": "ms"
+          },
+          {
+            "name": "neovim load time",
+            "value": 82.8090779,
             "unit": "ms"
           }
         ]
