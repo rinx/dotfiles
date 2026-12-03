@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796259989921,
+  "lastUpdate": 1796261510550,
   "repoUrl": "https://github.com/rinx/dotfiles",
   "entries": {
     "Benchmark": [
@@ -39005,6 +39005,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "neovim load time",
             "value": 82.87806900000001,
+            "unit": "ms"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "rintaro.okamura@gmail.com",
+            "name": "Rintaro Okamura",
+            "username": "rinx"
+          },
+          "committer": {
+            "email": "rintaro.okamura@gmail.com",
+            "name": "Rintaro Okamura",
+            "username": "rinx"
+          },
+          "distinct": true,
+          "id": "da0366333726193d2b69108cb0d3e444f686e02a",
+          "message": "nix: use nixos-lima/nixos-lima\n\nremove workaround\n\nSigned-off-by: Rintaro Okamura <rintaro.okamura@gmail.com>",
+          "timestamp": "2026-12-03T10:27:45+09:00",
+          "tree_id": "31ea283531fc753f45b1f199af10ba571313db24",
+          "url": "https://github.com/rinx/dotfiles/commit/da0366333726193d2b69108cb0d3e444f686e02a"
+        },
+        "date": 1796261508371,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "zsh load time",
+            "value": 32.1256604,
+            "unit": "ms"
+          },
+          {
+            "name": "neovim load time",
+            "value": 72.6979996,
             "unit": "ms"
           }
         ]
