@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796283534807,
+  "lastUpdate": 1796481285845,
   "repoUrl": "https://github.com/rinx/dotfiles",
   "entries": {
     "Benchmark": [
@@ -39107,6 +39107,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "neovim load time",
             "value": 82.8090779,
+            "unit": "ms"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "29139614+renovate[bot]@users.noreply.github.com",
+            "name": "renovate[bot]",
+            "username": "renovate[bot]"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "9f27e11e745ce0f568483d72a96a52bafe07148c",
+          "message": "chore(deps): update cachix/cachix-action action to v18 (#494)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-05T23:31:22+09:00",
+          "tree_id": "2d30f5f162fbb79b7d2c55b379626ccdbb6bed1b",
+          "url": "https://github.com/rinx/dotfiles/commit/9f27e11e745ce0f568483d72a96a52bafe07148c"
+        },
+        "date": 1796481282809,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "zsh load time",
+            "value": 38.51285109999999,
+            "unit": "ms"
+          },
+          {
+            "name": "neovim load time",
+            "value": 92.1722028,
             "unit": "ms"
           }
         ]
