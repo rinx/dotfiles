@@ -146,6 +146,7 @@
             inherit system;
           };
           packages = rec {
+            bpftrace-language-server = pkgs.callPackage ./nix/pkgs/tools/bpftrace-language-server { };
             fennel-ls = pkgs.callPackage ./nix/pkgs/tools/fennel-ls { };
             ghtkn = pkgs.callPackage ./nix/pkgs/tools/ghtkn { };
             rq = pkgs.callPackage ./nix/pkgs/tools/rq { };
@@ -173,6 +174,7 @@
               paths = import ./nix/pkgs/extra {
                 inherit pkgs system;
 
+                bpftrace-language-server = bpftrace-language-server;
                 fennel-ls = fennel-ls;
                 rq = rq;
               };

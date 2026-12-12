@@ -40,6 +40,8 @@ let
         bpftools
         bpftrace
         chromium
+
+        inputs.bpftrace-language-server
       ];
 in
 with pkgs;
