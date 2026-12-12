@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797059908212,
+  "lastUpdate": 1797061679067,
   "repoUrl": "https://github.com/rinx/dotfiles",
   "entries": {
     "Benchmark": [
@@ -39243,6 +39243,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "neovim load time",
             "value": 102.1383531,
+            "unit": "ms"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "rintaro.okamura@gmail.com",
+            "name": "Rintaro Okamura",
+            "username": "rinx"
+          },
+          "committer": {
+            "email": "rintaro.okamura@gmail.com",
+            "name": "Rintaro Okamura",
+            "username": "rinx"
+          },
+          "distinct": true,
+          "id": "fbb9ca479c7a2c5dc7e259ac5fc78716e3aa8edb",
+          "message": "nvim/lsp: fix bpftrace-language-server startup command\n\nSigned-off-by: Rintaro Okamura <rintaro.okamura@gmail.com>",
+          "timestamp": "2026-12-12T16:44:37+09:00",
+          "tree_id": "23374ac7e89de3c3e7a03e7bbf17bbbf7c3970a4",
+          "url": "https://github.com/rinx/dotfiles/commit/fbb9ca479c7a2c5dc7e259ac5fc78716e3aa8edb"
+        },
+        "date": 1797061677271,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "zsh load time",
+            "value": 31.499633700000004,
+            "unit": "ms"
+          },
+          {
+            "name": "neovim load time",
+            "value": 70.5724516,
             "unit": "ms"
           }
         ]
