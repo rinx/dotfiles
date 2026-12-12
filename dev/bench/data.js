@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796777439689,
+  "lastUpdate": 1797054757964,
   "repoUrl": "https://github.com/rinx/dotfiles",
   "entries": {
     "Benchmark": [
@@ -39175,6 +39175,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "neovim load time",
             "value": 77.6522711,
+            "unit": "ms"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "rintaro.okamura@gmail.com",
+            "name": "Rintaro Okamura",
+            "username": "rinx"
+          },
+          "committer": {
+            "email": "rintaro.okamura@gmail.com",
+            "name": "Rintaro Okamura",
+            "username": "rinx"
+          },
+          "distinct": true,
+          "id": "5403c62703c74b20af171ebda14ba6024568acfd",
+          "message": "nvim/treesitter: add bpftrace parser\n\nSigned-off-by: Rintaro Okamura <rintaro.okamura@gmail.com>",
+          "timestamp": "2026-12-12T14:48:27+09:00",
+          "tree_id": "f7ffceb178491861687ee5892dd26ee1a00395bd",
+          "url": "https://github.com/rinx/dotfiles/commit/5403c62703c74b20af171ebda14ba6024568acfd"
+        },
+        "date": 1797054755668,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "zsh load time",
+            "value": 43.29524789999999,
+            "unit": "ms"
+          },
+          {
+            "name": "neovim load time",
+            "value": 98.25684679999999,
             "unit": "ms"
           }
         ]
