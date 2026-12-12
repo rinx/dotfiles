@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797054757964,
+  "lastUpdate": 1797059908212,
   "repoUrl": "https://github.com/rinx/dotfiles",
   "entries": {
     "Benchmark": [
@@ -39209,6 +39209,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "neovim load time",
             "value": 98.25684679999999,
+            "unit": "ms"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "rintaro.okamura@gmail.com",
+            "name": "Rintaro Okamura",
+            "username": "rinx"
+          },
+          "committer": {
+            "email": "rintaro.okamura@gmail.com",
+            "name": "Rintaro Okamura",
+            "username": "rinx"
+          },
+          "distinct": true,
+          "id": "6514c18138378f8f4ca141337402cd9c01fc8081",
+          "message": "nix: add bpftrace-language-server\n\nSigned-off-by: Rintaro Okamura <rintaro.okamura@gmail.com>",
+          "timestamp": "2026-12-12T16:14:14+09:00",
+          "tree_id": "3ee1a1db739503aae46cff0be356b3352c9e5303",
+          "url": "https://github.com/rinx/dotfiles/commit/6514c18138378f8f4ca141337402cd9c01fc8081"
+        },
+        "date": 1797059905829,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "zsh load time",
+            "value": 31.9957905,
+            "unit": "ms"
+          },
+          {
+            "name": "neovim load time",
+            "value": 102.1383531,
             "unit": "ms"
           }
         ]
