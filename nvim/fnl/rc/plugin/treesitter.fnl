@@ -4,6 +4,7 @@
 
 (local languages
   [:bash
+   :bpftrace
    :c
    :clojure
    :cmake
