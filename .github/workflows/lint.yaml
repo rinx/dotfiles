@@ -33,7 +33,7 @@ jobs:
           skipPush: true
       - uses: nicknovitski/nix-develop@v1.2.1
       - name: Run ast-grep with reviewdog
-        uses: reviewdog/action-ast-grep@v1.70.2
+        uses: reviewdog/action-ast-grep@v1.70.3
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           level: info
