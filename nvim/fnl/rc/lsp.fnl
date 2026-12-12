@@ -153,7 +153,7 @@
    :bashls {:settings
             {:bashIde
              {:shfmt {:caseIndent true}}}}
-   :bpftrace_language_server {:cmd :bpftrace-language-server
+   :bpftrace_language_server {:cmd [:bpftrace-language-server]
                               :filetypes [:bpftrace]}
    :buf_ls {}
    :clojure_lsp {}
