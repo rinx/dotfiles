@@ -24,7 +24,7 @@ workflows:
         - 'cachix/cachix-action@v18'
         - 'cachix/install-nix-action@v32.1.0'
         - 'nicknovitski/nix-develop@v1.2.1'
-        - 'reviewdog/action-ast-grep@v1.70.2'
+        - 'reviewdog/action-ast-grep@v1.70.3'
     '.github/workflows/nix-diff.yaml':
         - 'actions/checkout@v7.0.1'
         - 'actions/create-github-app-token@v3.4.0'
@@ -85,9 +85,9 @@ dependencies:
         commit: 'sha1-382a9ed9481c7c1f94f68b72ef105b3417c73877'
         owner_id: 36824654
         repo_id: 212301524
-    'github/codeql-action@915412ff23e8b7659517e607487dbeae018f2934':
-        ref: 'v4.39.5'
-        commit: 'sha1-915412ff23e8b7659517e607487dbeae018f2934'
+    'github/codeql-action@819595899d1cfe1cc8699600736abce75d59edb3':
+        ref: 'v4.39.6'
+        commit: 'sha1-819595899d1cfe1cc8699600736abce75d59edb3'
         owner_id: 9919
         repo_id: 259445878
     'natsukium/nix-diff-action@v1.2.1':
@@ -100,13 +100,13 @@ dependencies:
         commit: 'sha1-9be7cfb4b10451d3390a75dc18ad0465bed4932a'
         owner_id: 151337
         repo_id: 706956179
-    'reviewdog/action-ast-grep@v1.70.2':
-        ref: 'v1.70.2'
-        commit: 'sha1-8dad831bb760795df44474dfe624bd6584e2ab22'
+    'reviewdog/action-ast-grep@v1.70.3':
+        ref: 'v1.70.3'
+        commit: 'sha1-5c737c61e23cb4f410996cf0bec145773c16b21d'
         owner_id: 48765237
         repo_id: 845939246
         uses:
-            - 'github/codeql-action@915412ff23e8b7659517e607487dbeae018f2934'
+            - 'github/codeql-action@819595899d1cfe1cc8699600736abce75d59edb3'
             - 'reviewdog/action-setup@d8a7baabd7f3e8544ee4dbde3ee41d0011c3a93f'
     'reviewdog/action-setup@d8a7baabd7f3e8544ee4dbde3ee41d0011c3a93f':
         ref: 'v1.5.0'
