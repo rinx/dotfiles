@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797223260695,
+  "lastUpdate": 1797223810865,
   "repoUrl": "https://github.com/rinx/dotfiles",
   "entries": {
     "Benchmark": [
@@ -39311,6 +39311,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "neovim load time",
             "value": 88.99580620000002,
+            "unit": "ms"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "29139614+renovate[bot]@users.noreply.github.com",
+            "name": "renovate[bot]",
+            "username": "renovate[bot]"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "ab7a2dbc575ba2927a052a0bfff2eb84d76d8e46",
+          "message": "chore(deps): update neovim plugins (#495)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-14T13:47:46+09:00",
+          "tree_id": "847401cd005d50b7c0928a5d46b47e682e0d938d",
+          "url": "https://github.com/rinx/dotfiles/commit/ab7a2dbc575ba2927a052a0bfff2eb84d76d8e46"
+        },
+        "date": 1797223808101,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "zsh load time",
+            "value": 21.191753400000003,
+            "unit": "ms"
+          },
+          {
+            "name": "neovim load time",
+            "value": 54.67455689999999,
             "unit": "ms"
           }
         ]
