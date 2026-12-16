@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797382091239,
+  "lastUpdate": 1797383729585,
   "repoUrl": "https://github.com/rinx/dotfiles",
   "entries": {
     "Benchmark": [
@@ -39379,6 +39379,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "neovim load time",
             "value": 66.73605710000001,
+            "unit": "ms"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "29139614+renovate[bot]@users.noreply.github.com",
+            "name": "renovate[bot]",
+            "username": "renovate[bot]"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "2b10f0b60a0d2b8c3547b5e98aaf5d536a6d0cfb",
+          "message": "chore(deps): lock file maintenance (#497)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-16T00:59:42Z",
+          "tree_id": "a90d7d07723461a6b4bb96057eccba80382e8c0c",
+          "url": "https://github.com/rinx/dotfiles/commit/2b10f0b60a0d2b8c3547b5e98aaf5d536a6d0cfb"
+        },
+        "date": 1797383727305,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "zsh load time",
+            "value": 36.1107889,
+            "unit": "ms"
+          },
+          {
+            "name": "neovim load time",
+            "value": 86.34669070000001,
             "unit": "ms"
           }
         ]
