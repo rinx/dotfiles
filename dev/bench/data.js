@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797223810865,
+  "lastUpdate": 1797382091239,
   "repoUrl": "https://github.com/rinx/dotfiles",
   "entries": {
     "Benchmark": [
@@ -39345,6 +39345,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "neovim load time",
             "value": 54.67455689999999,
+            "unit": "ms"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "29139614+renovate[bot]@users.noreply.github.com",
+            "name": "renovate[bot]",
+            "username": "renovate[bot]"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "4fd39bdce62b6021c5c47a791e440c0bb7b111b4",
+          "message": "chore(deps): update reviewdog/action-ast-grep action to v1.71.1 (#500)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-16T09:44:23+09:00",
+          "tree_id": "450a892854637449cced46ecf46347ab856511ee",
+          "url": "https://github.com/rinx/dotfiles/commit/4fd39bdce62b6021c5c47a791e440c0bb7b111b4"
+        },
+        "date": 1797382088986,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "zsh load time",
+            "value": 28.421173900000003,
+            "unit": "ms"
+          },
+          {
+            "name": "neovim load time",
+            "value": 66.73605710000001,
             "unit": "ms"
           }
         ]
