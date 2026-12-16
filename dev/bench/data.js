@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797383729585,
+  "lastUpdate": 1797385214321,
   "repoUrl": "https://github.com/rinx/dotfiles",
   "entries": {
     "Benchmark": [
@@ -39413,6 +39413,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "neovim load time",
             "value": 86.34669070000001,
+            "unit": "ms"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "29139614+renovate[bot]@users.noreply.github.com",
+            "name": "renovate[bot]",
+            "username": "renovate[bot]"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "a2f00c634cbe3728fb538dade1fa350cb4dcc5cd",
+          "message": "chore(deps): update cachix/install-nix-action action to v32.1.1 (#499)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-16T10:37:03+09:00",
+          "tree_id": "53a8e32a12931de9f798be0bb5663af820a32f05",
+          "url": "https://github.com/rinx/dotfiles/commit/a2f00c634cbe3728fb538dade1fa350cb4dcc5cd"
+        },
+        "date": 1797385211737,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "zsh load time",
+            "value": 31.6296583,
+            "unit": "ms"
+          },
+          {
+            "name": "neovim load time",
+            "value": 88.36766130000001,
             "unit": "ms"
           }
         ]
