@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797385290457,
+  "lastUpdate": 1797743632692,
   "repoUrl": "https://github.com/rinx/dotfiles",
   "entries": {
     "Benchmark": [
@@ -39481,6 +39481,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "neovim load time",
             "value": 65.6535102,
+            "unit": "ms"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "29139614+renovate[bot]@users.noreply.github.com",
+            "name": "renovate[bot]",
+            "username": "renovate[bot]"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "da6fb4c6370e976f8c11ebc305a9c056aed4dd84",
+          "message": "chore(deps): update actions/create-github-app-token action to v3.5.0 (#502)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-20T14:10:51+09:00",
+          "tree_id": "64d50206c2e3bfe9db6bbbb85afb2018b3296877",
+          "url": "https://github.com/rinx/dotfiles/commit/da6fb4c6370e976f8c11ebc305a9c056aed4dd84"
+        },
+        "date": 1797743630104,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "zsh load time",
+            "value": 34.0218712,
+            "unit": "ms"
+          },
+          {
+            "name": "neovim load time",
+            "value": 73.6129944,
             "unit": "ms"
           }
         ]
